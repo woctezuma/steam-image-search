@@ -10,8 +10,26 @@ Image features have been pre-computed, using OpenAI's [CLIP][openai-clip] model 
 
 ## Usage
 
+### Notebook
+
 Run [`steam_image_search.ipynb`][colab-notebook].
 [![Open In Colab][colab-badge]][colab-notebook]
+
+The notebook includes:
+- **Interactive search**: text input widget with adjustable number of results,
+- **Batch search**: compare multiple queries side-by-side,
+- **Export**: save results to CSV or JSON.
+
+### Web App
+
+Run the Streamlit web app locally:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The web app supports both text-based and reverse image search with CSV export.
 
 ## Results
 
