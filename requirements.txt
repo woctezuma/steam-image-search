@@ -1,0 +1,9 @@
+streamlit>=1.28.0
+torch>=2.0.0
+git+https://github.com/openai/CLIP.git
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+Pillow>=10.0.0
+requests>=2.31.0
+gdown>=4.7.1
+matplotlib>=3.7.0
