@@ -12,6 +12,12 @@ Image features have been pre-computed, using OpenAI's [CLIP][openai-clip] model 
 
 ### Notebook
 
+For local notebook use, install the notebook-specific dependencies:
+
+```bash
+pip install -r requirements-notebook.txt
+```
+
 Run [`steam_image_search.ipynb`][colab-notebook].
 [![Open In Colab][colab-badge]][colab-notebook]
 
@@ -29,7 +35,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The web app supports both text-based and reverse image search with CSV export.
+The web app supports both text-based and reverse image search with CSV export. Data files are downloaded into `data/` on the first run and verified against SHA-256 checksums.
 
 ## Results
 
